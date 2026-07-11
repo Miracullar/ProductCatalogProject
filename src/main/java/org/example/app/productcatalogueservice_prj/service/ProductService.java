@@ -8,8 +8,9 @@ import java.util.List;
 
 @Service
 public class ProductService implements IProductService {
-    @Override
-    public Product getProductById(Long id) {
+    
+    @GetMapping("https://fakestoreapi.com/products/{id}")
+    public Product getProductById(@Pathvariable Long id) {
         return null;
     }
     //Working push??
