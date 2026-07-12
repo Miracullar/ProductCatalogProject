@@ -12,4 +12,6 @@ public class FakeStoreProductDto {
     private String category;
     private Double price;
     private String image;
+
+
 }

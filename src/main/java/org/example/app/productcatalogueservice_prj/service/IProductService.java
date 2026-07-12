@@ -1,11 +1,13 @@
 package org.example.app.productcatalogueservice_prj.service;
 
+import org.example.app.productcatalogueservice_prj.dtos.FakeStoreProductDto;
+import org.example.app.productcatalogueservice_prj.dtos.ProductDto;
 import org.example.app.productcatalogueservice_prj.models.Product;
 
 import java.util.List;
 
 public interface IProductService {
-    Product getProductById(Long id);
+    ProductDto getProductById(Long id);
 
     List<Product> getAllProducts();
 
